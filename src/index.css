@@ -1,0 +1,283 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #FBF9F5;
+  --color-limestone: #F3F0EA;
+  --color-sheet: #FFFFFF;
+  --color-rule: #E4DFD3;
+  --color-rule-strong: #CFC8B8;
+  --color-ink: #1C1917;
+  --color-ink-secondary: #57534E;
+  --color-ink-muted: #78716C;
+  --color-lapis: #1E3A8A;
+  --color-lapis-soft: #EFF3FA;
+  --color-forest: #14532D;
+  --color-forest-soft: #F0F7F2;
+  --color-rust: #9A3412;
+  --color-rust-soft: #FDF3EF;
+}
+
+@layer base {
+  html {
+    background-color: #FBF9F5;
+    color: #1C1917;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: #FBF9F5;
+    color: #1C1917;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1E3A8A;
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth hairline scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6D0C4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B0A0;
+}
+
+/* Editorial Markdown Report Typography */
+.dossier-prose {
+  font-size: 0.96875rem;
+  line-height: 1.75;
+  color: #292524;
+  max-width: 68ch;
+}
+
+.dossier-prose h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.875rem;
+  font-weight: 500;
+  line-height: 1.22;
+  color: #1C1917;
+  margin-top: 2rem;
+  margin-bottom: 0.875rem;
+  letter-spacing: -0.02em;
+}
+
+.dossier-prose h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+  line-height: 1.28;
+  color: #1C1917;
+  margin-top: 2.25rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid #E4DFD3;
+  letter-spacing: -0.015em;
+}
+
+.dossier-prose h3 {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #1C1917;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.dossier-prose p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.dossier-prose ul, .dossier-prose ol {
+  margin-top: 0.5rem;
+  margin-bottom: 1.125rem;
+  padding-left: 1.35rem;
+}
+
+.dossier-prose ul {
+  list-style-type: disc;
+}
+
+.dossier-prose ol {
+  list-style-type: decimal;
+}
+
+.dossier-prose li {
+  margin-bottom: 0.4rem;
+  padding-left: 0.25rem;
+}
+
+.dossier-prose li::marker {
+  color: #78716C;
+}
+
+.dossier-prose strong {
+  font-weight: 600;
+  color: #1C1917;
+}
+
+.dossier-prose blockquote {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border-top: 1px solid #E4DFD3;
+  border-bottom: 1px solid #E4DFD3;
+  font-family: "Fraunces", Georgia, serif;
+  font-style: italic;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: #292524;
+  background-color: #F8F6F1;
+}
+
+.dossier-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  display: block;
+  overflow-x: auto;
+}
+
+.dossier-prose thead th {
+  text-align: left;
+  font-weight: 600;
+  color: #1C1917;
+  background-color: #F3F0EA;
+  padding: 0.65rem 0.875rem;
+  border-top: 1px solid #CFC8B8;
+  border-bottom: 1px solid #CFC8B8;
+  white-space: nowrap;
+}
+
+.dossier-prose tbody td {
+  padding: 0.65rem 0.875rem;
+  border-bottom: 1px solid #E4DFD3;
+  vertical-align: top;
+  color: #292524;
+}
+
+.dossier-prose tbody tr:hover td {
+  background-color: #F8F6F1;
+}
+
+.dossier-prose a {
+  color: #1E3A8A;
+  text-decoration: underline;
+  text-decoration-color: rgba(30, 58, 138, 0.35);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 150ms ease;
+}
+
+.dossier-prose a:hover {
+  text-decoration-color: #1E3A8A;
+}
+
+.dossier-prose code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.84em;
+  background-color: #F3F0EA;
+  padding: 0.12rem 0.32rem;
+  border-radius: 3px;
+  color: #1C1917;
+}
+
+.dossier-prose pre {
+  background-color: #F3F0EA;
+  border: 1px solid #E4DFD3;
+  padding: 1rem;
+  overflow-x: auto;
+  border-radius: 4px;
+  margin: 1.25rem 0;
+}
+
+.dossier-prose pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.dossier-prose hr {
+  border: 0;
+  border-top: 1px solid #E4DFD3;
+  margin: 2rem 0;
+}
+
+/* Citation superscript anchor */
+.citation-ref {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  line-height: 1;
+  color: #1E3A8A;
+  background-color: #EFF3FA;
+  border: 1px solid rgba(30, 58, 138, 0.18);
+  border-radius: 3px;
+  padding: 0.15rem 0.32rem;
+  margin: 0 0.12rem;
+  vertical-align: super;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, transform 150ms ease;
+  text-decoration: none;
+}
+
+.citation-ref:hover {
+  background-color: #1E3A8A;
+  color: #FFFFFF;
+}
+
+/* Gentle animation for live activity pulse respecting reduced motion */
+@keyframes subtle-fade {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-subtle-fade {
+  animation: subtle-fade 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-subtle-fade {
+    animation: none;
+  }
+}
+
+@media print {
+  header, .no-print {
+    display: none !important;
+  }
+  body, html {
+    background: #FFFFFF !important;
+  }
+  .print-full {
+    width: 100% !important;
+    max-width: 100% !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+}

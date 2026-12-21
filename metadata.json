@@ -1,0 +1,6 @@
+{
+  "name": "Dossier",
+  "description": "A personal comparison and deep-research studio that turns big decisions and open questions into live-updating, cited web research reports with pros, cons, and key takeaways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
